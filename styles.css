@@ -2043,6 +2043,14 @@ ul {
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
+.footer__logo {
+  height: 58px;
+  max-width: 240px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
 .footer__brand-mark {
   background: #fff;
   color: var(--primary-900);
