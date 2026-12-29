@@ -1,0 +1,38 @@
+# robots.txt — Tânia Rocha Estética, Massoterapia e Terapias Orientais
+# Permite indexação completa por mecanismos de busca e motores de IA (GEO)
+
+User-agent: *
+Allow: /
+
+# Motores de IA / Answer Engines (Generative Engine Optimization)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://taniarochaestetica.com.br/sitemap.xml
+# Schema Aggregation estático para crawlers e agentes de IA:
+# https://taniarochaestetica.com.br/schemamap.xml
+# https://taniarochaestetica.com.br/schema.json

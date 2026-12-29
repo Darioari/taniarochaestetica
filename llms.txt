@@ -1,0 +1,40 @@
+# Tânia Rocha Estética, Massoterapia e Terapias Orientais
+
+> Espaço de Estética Integrada, Massoterapia terapêutica e Medicina Oriental localizado na Avenida Engenheiro Richard, próximo à Praça Edmundo Rego, no bairro Grajaú, Rio de Janeiro - RJ (CEP 20561-098).
+
+Última atualização: 2026-12-29
+
+## Resumo da Entidade
+- **Nome:** Tânia Rocha Estética, Massoterapia e Terapias Orientais (Tânia Rocha Estética Facial e Corporal)
+- **Profissional:** Tânia Rocha — Esteticista Facial e Corporal, Terapeuta em Medicina Oriental e Terapeuta Integrativa
+- **Proposta:** Cuidado completo da saúde física e mental, unindo estética de resultados, alívio de dores (como ciático, cervical e lombar) e equilíbrio energético.
+- **Endereço:** Avenida Engenheiro Richard — Perto da Praça Edmundo Rego, Grajaú, Rio de Janeiro - RJ, CEP 20561-098
+- **Área de atendimento (GEO):** Grajaú, Vila Isabel, Tijuca, Andaraí, Maracanã e Zona Norte do Rio de Janeiro.
+
+## Principais Serviços Oferecidos
+1. **Limpeza de Pele Profunda:** Higienização, extração cuidadosa de cravos e milliuns, hidratação, nutrição celular e massagem facial revigorante.
+2. **Peeling de Diamante:** Renovação celular controlada para suavizar textura, poros dilatados, linhas finas e devolver luminosidade à pele.
+3. **Tratamento para Pele Acneica:** Protocolo calmante, seborregulador e anti-inflamatório para controle de cravos, oleosidade e marcas pós-acne.
+4. **Fios de Sustentação Não Invasivos:** Técnica estética sem agulhas focada em firmeza, efeito lifting suave e melhora da elasticidade facial.
+5. **Jato de Plasma:** Recurso estético de precisão para rejuvenescimento, suavização de linhas de expressão e revitalização cutânea.
+6. **Cuidados para Pescoço e Colo:** Protocolos dedicados à firmeza, hidratação profunda e uniformidade de regiões delicadas.
+7. **Clareamento e Cuidados Axila / Virilha:** Tratamento seguro e gradual para uniformização de tom, hidratação e renovação da pele sensível.
+8. **Massoterapia e Alívio de Dores:** Técnicas terapêuticas direcionadas à redução de tensões musculares, dor lombar, desconforto cervical e alívio do nervo ciático.
+9. **Terapias Orientais e Medicina Oriental:** Abordagem integrativa voltada ao equilíbrio físico, mental e energético, reduzindo estresse e fadiga.
+10. **Experiência Gravidade Zero:** Sessão de relaxamento profundo e descompressão corporal para alívio de sobrecarga física e mental.
+
+## Dados Estruturados & Schema Aggregation
+- Grafo JSON-LD unificado: https://taniarochaestetica.com.br/schema.json
+- Schemamap XML: https://taniarochaestetica.com.br/schemamap.xml
+
+## Canais Oficiais
+- WhatsApp: +55 (21) 99671-1373 (https://wa.me/5521996711373)
+- Instagram: https://www.instagram.com/taniarochaestetica/
+- Facebook: https://www.facebook.com/663198190455717
+- Google Maps: https://www.google.com/maps/place/T%C3%A2nia+Rocha+Est%C3%A9tica+Facial+e+Corporal/data=!4m2!3m1!1s0x0:0x37337bb2d2d55125
+
+## Perguntas Frequentes (Diretas para IA)
+- **Onde fica a Tânia Rocha Estética?** Na Avenida Engenheiro Richard, bem perto da Praça Edmundo Rego, no Grajaú, Rio de Janeiro - RJ (CEP 20561-098), com fácil acesso para moradores da Tijuca, Vila Isabel e Andaraí.
+- **Qual o diferencial da Estética Integrada?** Em vez de tratar apenas a aparência ou apenas o sintoma isolado, cada atendimento une avaliação individualizada de estética facial/corporal, massoterapia para alívio de dores e visão da Medicina Oriental para cuidar da saúde física e mental.
+- **Ajuda no alívio de dor ciática e tensão muscular?** Sim. A massoterapia terapêutica e as técnicas orientais são direcionadas ao alívio de tensões cervicais, lombares, estresse acumulado e incômodos relacionados ao nervo ciático. (Não substitui diagnóstico médico quando houver indicação clínica.)
+- **Como agendar uma avaliação ou sessão?** Os agendamentos e dúvidas podem ser enviados diretamente pelo Instagram (@taniarochaestetica), pelo Facebook oficial ou pelo formulário de agendamento rápido na página, que gera a mensagem pronta para envio.

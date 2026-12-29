@@ -1,0 +1,10 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Duplicate raw uploads kept locally (optimized copies live in /assets)
+logo tanea rocha.jpg
+favicon tanea rocha.jpg

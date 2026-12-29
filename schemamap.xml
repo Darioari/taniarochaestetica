@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Schema Aggregation estático (equivalente ao schemamap para LP de página única) -->
+<schemamap xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <schema>
+    <loc>https://taniarochaestetica.com.br/schema.json</loc>
+    <lastmod>2026-12-29</lastmod>
+    <source>https://taniarochaestetica.com.br/</source>
+    <format>application/ld+json</format>
+  </schema>
+</schemamap>

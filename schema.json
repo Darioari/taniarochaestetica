@@ -1,0 +1,216 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://taniarochaestetica.com.br/#webpage",
+      "url": "https://taniarochaestetica.com.br/",
+      "name": "Tânia Rocha Estética, Massoterapia e Terapias Orientais no Grajaú, RJ",
+      "description": "Estética integrada, massoterapia para alívio de dores e terapias orientais na Avenida Engenheiro Richard, perto da Praça Edmundo Rego, Grajaú, Rio de Janeiro.",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "about": {
+        "@id": "https://taniarochaestetica.com.br/#business"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://taniarochaestetica.com.br/#person",
+      "name": "Tânia Rocha",
+      "jobTitle": "Esteticista Facial e Corporal, Terapeuta em Medicina Oriental e Terapeuta Integrativa",
+      "worksFor": {
+        "@id": "https://taniarochaestetica.com.br/#business"
+      },
+      "knowsAbout": [
+        "Estética Integrada",
+        "Estética Facial e Corporal",
+        "Massoterapia Terapêutica",
+        "Alívio de Dores",
+        "Dor Ciática",
+        "Medicina Oriental",
+        "Terapias Integrativas",
+        "Limpeza de Pele Profunda",
+        "Peeling de Diamante",
+        "Fios de Sustentação Não Invasivos",
+        "Jato de Plasma"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/taniarochaestetica/",
+        "https://www.facebook.com/663198190455717"
+      ]
+    },
+    {
+      "@type": "HealthAndBeautyBusiness",
+      "@id": "https://taniarochaestetica.com.br/#business",
+      "name": "Tânia Rocha Estética, Massoterapia e Terapias Orientais",
+      "alternateName": "Tânia Rocha Estética Facial e Corporal",
+      "description": "Espaço de estética integrada, massoterapia para alívio de dores e terapias de medicina oriental focado na saúde física e mental no bairro Grajaú, Rio de Janeiro.",
+      "url": "https://taniarochaestetica.com.br/",
+      "logo": "https://taniarochaestetica.com.br/assets/logo-tania-rocha.jpg",
+      "telephone": "+55-21-99671-1373",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+55-21-99671-1373",
+        "contactType": "reservations",
+        "areaServed": "BR",
+        "availableLanguage": "Portuguese"
+      },
+      "image": [
+        "https://taniarochaestetica.com.br/assets/showcase-spa.jpg",
+        "https://taniarochaestetica.com.br/assets/tania-rocha-capa.png"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Avenida Engenheiro Richard - Perto da Praça Edmundo Rego",
+        "addressLocality": "Rio de Janeiro",
+        "addressRegion": "RJ",
+        "postalCode": "20561-098",
+        "addressCountry": "BR"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Grajaú, Rio de Janeiro"
+        },
+        {
+          "@type": "Place",
+          "name": "Tijuca, Rio de Janeiro"
+        },
+        {
+          "@type": "Place",
+          "name": "Vila Isabel, Rio de Janeiro"
+        },
+        {
+          "@type": "Place",
+          "name": "Andaraí, Rio de Janeiro"
+        },
+        {
+          "@type": "Place",
+          "name": "Maracanã, Rio de Janeiro"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/taniarochaestetica/",
+        "https://www.facebook.com/663198190455717",
+        "https://www.google.com/maps/place/T%C3%A2nia+Rocha+Est%C3%A9tica+Facial+e+Corporal/data=!4m2!3m1!1s0x0:0x37337bb2d2d55125"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços de Estética Integrada, Massoterapia e Terapias Orientais",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Limpeza de Pele Profunda"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Peeling de Diamante"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Tratamento para Pele Acneica"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Fios de Sustentação Não Invasivos"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Jato de Plasma"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cuidados para Pescoço, Colo, Axila e Virilha"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Massoterapia e Alívio de Dores (Ciático, Lombar e Cervical)"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Terapias Orientais e Sessão Gravidade Zero"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://taniarochaestetica.com.br/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Onde fica o espaço Tânia Rocha Estética?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Estamos localizados na Avenida Engenheiro Richard, bem perto da Praça Edmundo Rego, no Grajaú, Rio de Janeiro — RJ (CEP 20561-098), com fácil acesso para quem vem da Tijuca, Vila Isabel, Andaraí e Maracanã."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é a Estética Integrada e como ela difere da estética tradicional?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Estética Integrada une protocolos faciais e corporais com a visão da Medicina Oriental e da terapia integrativa. Além de cuidar da aparência da pele, o atendimento considera o nível de estresse, tensões musculares e o equilíbrio físico e mental."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A massoterapia e as terapias orientais ajudam no alívio de dor ciática?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. As sessões terapêuticas utilizam técnicas manuais direcionadas para soltar tensões lombares, glúteas, cervicais e aliviar incômodos ligados ao nervo ciático. Em casos de dor aguda intensa, sempre recomendamos acompanhamento médico conjunto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a diferença entre limpeza de pele profunda e peeling de diamante?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A limpeza de pele profunda remove cravos, milliuns e impurezas dos poros, seguida de hidratação, nutrição e massagem revigorante. O peeling de diamante promove uma esfoliação física suave e controlada para renovar a textura, luminosidade e viço da pele."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Os fios de sustentação não invasivos e o jato de plasma são agressivos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os fios de sustentação não invasivos são aplicados sem agulhas, promovendo firmeza e efeito lifting suave. Já o jato de plasma é um recurso estético de precisão avaliado previamente conforme a sensibilidade e necessidade da sua pele."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como faço para agendar uma avaliação ou sessão?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Basta clicar em Agendar Sessão nesta página para montar sua solicitação com o tratamento e período desejado, ou enviar uma mensagem direta pelo Instagram (@taniarochaestetica) e pelo Facebook oficial."
+          }
+        }
+      ]
+    }
+  ]
+}
